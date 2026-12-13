@@ -1,0 +1,34 @@
+# Python 3.11 recommended. Install with: pip install -r requirements.txt
+fastapi>=0.128,<1.0
+uvicorn[standard]>=0.34,<1.0
+python-multipart>=0.0.20,<1.0
+pydantic>=2.10,<3.0
+pydantic-settings>=2.7,<3.0
+python-dotenv>=1.0,<2.0
+SQLAlchemy>=2.0,<3.0
+
+# LangChain modular integrations (the older bundled community integrations are not used)
+langchain>=1.0,<2.0
+langchain-core>=1.0,<2.0
+langchain-text-splitters>=1.0,<2.0
+langchain-ollama>=1.0,<2.0
+langchain-chroma>=1.0,<2.0
+langchain-huggingface>=1.0,<2.0
+
+# Local RAG + document processing
+chromadb>=1.0,<2.0
+sentence-transformers>=3.4,<6.0
+torch>=2.6,<3.0
+pypdf>=5.0,<7.0
+
+# Frontend, analytics, and exports
+streamlit>=1.45,<2.0
+requests>=2.32,<3.0
+pandas>=2.2,<4.0
+plotly>=6.0,<7.0
+openpyxl>=3.1,<4.0
+reportlab>=4.2,<5.0
+
+# Quality
+pytest>=8.0,<10.0
+httpx>=0.27,<1.0
